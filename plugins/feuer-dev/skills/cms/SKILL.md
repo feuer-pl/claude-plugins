@@ -135,7 +135,7 @@ description: "Obsługa treści serwisu Feuer.pl przez konektor Feuer CMS — pro
 
 ## Dane wersji
 
-Plugin feuer-dev 0.1.58, dokumentacja z commita 21bb057.
+Plugin feuer-dev 0.1.59, dokumentacja z commita dbb416b.
 
 ## Spis dokumentów
 
