@@ -26,7 +26,7 @@
 - **[pdk4cc]** Strona główna (moduł `feuer-naglowek-przewijanie`, aktywny tylko przy `glowna`): na samej górze header ciemny, nieprzyklejony — półprzezroczysta maska na zdjęciu hero, odjeżdża z treścią; po wyjechaniu z ekranu przechodzi bez animacji w stan schowany (animacja migałaby jasnym headerem); po ruchu w górę o 24 px (ruch zsumowany w bieżącym kierunku) wysuwa się jasny i przyklejony (400 ms), po ruchu w dół — chowa się. Stan liczony od razu po załadowaniu wg bieżącego przewinięcia.
 - **[3ytjba]** Strefa górna (przewinięcie mniejsze niż dolna krawędź miejsca headera w toku strony — nad nim może stać belka zapowiedzi): przyklejony header zawsze pokazany i stopniowo przechodzi w ciemny w drodze na samą górę.
 - **[rwa934]** Otwarte menu (mega-panel, menu mobile, lista języków, pole wyszukiwania mobile — element headera z `aria-expanded="true"`) wstrzymuje zmianę stanu headera.
-- **[5b2w5m]** Przykleja się cały header (desktop — oba wiersze, mobile — belka); menu działa z przyklejonego headera w jego bieżącym wariancie. Kotwice (spis treści, „Do góry") zatrzymują się pod przyklejonym headerem (`scroll-padding-top` = wysokość headera). Przyklejony header staje pod paskiem administratora od 601 px (poniżej pasek nie jest przyklejony).
+- **[5b2w5m]** Przykleja się cały header (desktop — oba wiersze, mobile — belka); menu działa z przyklejonego headera w jego bieżącym wariancie. Kotwice (spis treści, „Do góry") zatrzymują się pod przyklejonym headerem (`scroll-padding-top` = wysokość headera; przy fokusie w headerze bez odstępu — [7u4dx5]). Przyklejony header staje pod paskiem administratora od 601 px (poniżej pasek nie jest przyklejony).
 
 ## Edytor
 
