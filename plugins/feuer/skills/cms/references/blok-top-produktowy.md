@@ -17,6 +17,7 @@
 | **[r4hwp8]** | Zdjęcie | obrazek wyróżniający wpisu (bez pola w bloku) | medium | obrazy | — | obowiązkowe — brak albo usunięty: stan „bez zdjęcia" (`.scena-zdjecie.bez-zdjecia` — [strony-zbiorcze.md](strony-zbiorcze.md), [3dh7tn]) i zgłoszenie pustego pola `obrazek` ([bloki.md](bloki.md), [aast68]); `loading="eager"` i `fetchpriority="high"` ([media.md](media.md), [s4ae2p]) |
 | **[t6t4te]** | Szerokość tła | `szerokoscTla` | panel „Ustawienia" — wspólne ustawienie szerokości tła: css.md, [k34pyh] | `1440`, `1920` | — | `1440` |
 
+- **[t3ppb6]** `sizes` zdjęcia: do 1023 px — `100vw`; od 1024 px — według proporcji zdjęcia: większa z wartości 633 px (szerokość ramki) i 583 px (najczęstsza wysokość ramki) × szerokość / wysokość zdjęcia. Przy `object-fit: cover` i poziomym zdjęciu o pobranym pliku decyduje wysokość ramki.
 - **[trpyjp]** Podpowiedzi pól wyboru („Wybierz wariant", „Termin") — zaszyte w kodzie (i18n) jako etykiety formularza.
 
 ## Dane
